@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Kevin Holland",
-        "Profile_URL": "https://www.ufc.com/athlete/kevin-holland",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-04/HOLLAND_KEVIN_04-11.png?itok=xjk8I5OI",
-        "Record": "29-15-0 (W-L-D)",
-        "SLpM": "4.24",
-        "SApM": "3.21",
-        "TD_Avg": "0.79",
-        "Sub_Avg": "0.60",
-        "Fight_Time": "10:47",
-        "Fight_Time_Seconds": 647,
-        "Division": "Welterweight",
-        "Rank": "10",
-        "Selected_Date": "2026-12-07T16:42:59.208041Z"
+        "Name": "Rei Tsuruya",
+        "Profile_URL": "https://www.ufc.com/athlete/rei-tsuruya",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-08/TSURUYA_REI_08-29.png?itok=Dd_qmDP3",
+        "Record": "12-1-0 (W-L-D)",
+        "SLpM": "2.85",
+        "SApM": "1.79",
+        "TD_Avg": "5.17",
+        "Sub_Avg": "2.11",
+        "Fight_Time": "09:07",
+        "Fight_Time_Seconds": 547,
+        "Division": "Flyweight",
+        "Rank": "14",
+        "Selected_Date": "2026-12-08T16:19:11.451422Z"
     },
     "past_fighters": [
-        "Josh Emmett",
         "Jared Cannonier",
         "Kevin Borjas",
         "Petr Yan",
         "Dustin Jacoby",
         "Geoff Neal",
-        "Tofiq Musayev"
+        "Tofiq Musayev",
+        "Kevin Holland"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2693,7 +2693,8 @@
             "Fight_Time": "09:07",
             "Fight_Time_Seconds": 547,
             "Division": "Flyweight",
-            "Rank": "14"
+            "Rank": "14",
+            "Selected_Date": "2026-12-08T16:19:11.451422Z"
         },
         "Salahdine Parnasse": {
             "Name": "Salahdine Parnasse",
