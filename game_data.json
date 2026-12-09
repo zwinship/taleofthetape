@@ -1,27 +1,25 @@
 {
     "daily_fighter": {
-        "Name": "Rei Tsuruya",
-        "Profile_URL": "https://www.ufc.com/athlete/rei-tsuruya",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-08/TSURUYA_REI_08-29.png?itok=Dd_qmDP3",
-        "Record": "12-1-0 (W-L-D)",
-        "SLpM": "2.85",
-        "SApM": "1.79",
-        "TD_Avg": "5.17",
-        "Sub_Avg": "2.11",
-        "Fight_Time": "09:07",
-        "Fight_Time_Seconds": 547,
-        "Division": "Flyweight",
-        "Rank": "14",
-        "Selected_Date": "2026-12-08T16:19:11.451422Z"
+        "Name": "Bogdan Guskov",
+        "Profile_URL": "https://www.ufc.com/athlete/bogdan-guskov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-12/GUSKOV_BOGDAN_12-06.png?itok=-Tri4jMe",
+        "Record": "18-3-0 (W-L-D)",
+        "SLpM": "Sig. Str. Defense is the percentage of significant strikes attempted against a fighter that do not land.\n                                          Takedown defense is the percentage of takedowns attempted against a fighter that do not land.\n                                          Knockdown Avg. is the average number of knockdowns per 15 Minutes window.",
+        "TD_Avg": "50\n                  %",
+        "Sub_Avg": "50\n                      %",
+        "Fight_Time_Seconds": 0,
+        "Division": "Light Heavyweight",
+        "Rank": "10",
+        "Selected_Date": "2026-12-09T18:43:33.440749Z"
     },
     "past_fighters": [
-        "Jared Cannonier",
         "Kevin Borjas",
         "Petr Yan",
         "Dustin Jacoby",
         "Geoff Neal",
         "Tofiq Musayev",
-        "Kevin Holland"
+        "Kevin Holland",
+        "Rei Tsuruya"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -436,7 +434,7 @@
             "Fight_Time": "13:17",
             "Fight_Time_Seconds": 797,
             "Division": "Flyweight",
-            "Rank": "15",
+            "Rank": "14",
             "Selected_Date": "2026-09-11T09:23:53.686706Z"
         },
         "Bruno Silva": {
@@ -1360,7 +1358,7 @@
             "Fight_Time": "17:35",
             "Fight_Time_Seconds": 1055,
             "Division": "Middleweight",
-            "Rank": "11",
+            "Rank": "14",
             "Selected_Date": "2026-08-15T05:26:20.455695Z"
         },
         "Caio Borralho": {
@@ -1637,7 +1635,7 @@
             "Fight_Time_Seconds": 0,
             "Division": "Light Heavyweight",
             "Rank": "10",
-            "Selected_Date": "2026-05-31T08:15:26.719461Z"
+            "Selected_Date": "2026-12-09T18:43:33.440749Z"
         },
         "Johnny Walker": {
             "Name": "Johnny Walker",
@@ -2244,7 +2242,7 @@
             "Fight_Time": "03:14",
             "Fight_Time_Seconds": 194,
             "Division": "Welterweight",
-            "Rank": "14",
+            "Rank": "15",
             "Selected_Date": "2026-07-17T07:18:01.913389Z"
         },
         "Raoni Barcelos": {
@@ -2259,7 +2257,7 @@
             "Fight_Time": "13:09",
             "Fight_Time_Seconds": 789,
             "Division": "Bantamweight",
-            "Rank": "15",
+            "Rank": "14",
             "Selected_Date": "2026-10-30T11:12:38.909436Z"
         },
         "Quillan Salkilld": {
@@ -2547,7 +2545,7 @@
             "Fight_Time": "09:46",
             "Fight_Time_Seconds": 586,
             "Division": "Middleweight",
-            "Rank": "10",
+            "Rank": "11",
             "Selected_Date": "2026-08-09T05:47:40.651734Z"
         },
         "Alessandro Costa": {
@@ -2693,7 +2691,7 @@
             "Fight_Time": "09:07",
             "Fight_Time_Seconds": 547,
             "Division": "Flyweight",
-            "Rank": "14",
+            "Rank": "15",
             "Selected_Date": "2026-12-08T16:19:11.451422Z"
         },
         "Salahdine Parnasse": {
@@ -2718,7 +2716,7 @@
             "Fight_Time": "13:54",
             "Fight_Time_Seconds": 834,
             "Division": "Middleweight",
-            "Rank": "14"
+            "Rank": "15"
         },
         "Pavel Andrusca": {
             "Name": "Pavel Andrusca",
@@ -2727,8 +2725,8 @@
             "Record": "9-0-0 (W-L-D)",
             "SLpM": "Standing \n      0 (0 %)",
             "Fight_Time_Seconds": 0,
-            "Division": "Featherweight",
-            "Rank": "8"
+            "Division": "Bantamweight",
+            "Rank": "15"
         },
         "Jalin Turner": {
             "Name": "Jalin Turner",
@@ -2798,7 +2796,7 @@
             "Fight_Time": "12:16",
             "Fight_Time_Seconds": 736,
             "Division": "Middleweight",
-            "Rank": "14"
+            "Rank": "10"
         },
         "Modestas Bukauskas": {
             "Name": "Modestas Bukauskas",
@@ -2854,7 +2852,21 @@
             "Fight_Time": "06:17",
             "Fight_Time_Seconds": 377,
             "Division": "Welterweight",
-            "Rank": "15"
+            "Rank": "14"
+        },
+        "Jafel Filho": {
+            "Name": "Jafel Filho",
+            "Profile_URL": "https://www.ufc.com/athlete/jafel-filho",
+            "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-12/FILHO_JAFEL_12-05.png?itok=rtZ8Eg5t",
+            "Record": "18-5-0 (W-L-D)",
+            "SLpM": "1.79",
+            "SApM": "1.75",
+            "TD_Avg": "2.29",
+            "Sub_Avg": "2.08",
+            "Fight_Time": "09:00",
+            "Fight_Time_Seconds": 540,
+            "Division": "Flyweight",
+            "Rank": "14"
         }
     }
 }
