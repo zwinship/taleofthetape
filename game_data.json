@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Max Holloway",
-        "Profile_URL": "https://www.ufc.com/athlete/max-holloway",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/HOLLOWAY_MAX_BMF_07-19.png?itok=Z9zVlm7E",
-        "Record": "27-8-0 (W-L-D)",
-        "SLpM": "7.20",
-        "SApM": "4.74",
-        "TD_Avg": "0.24",
-        "Sub_Avg": "0.30",
-        "Fight_Time": "16:23",
-        "Fight_Time_Seconds": 983,
-        "Division": "Lightweight",
-        "Rank": "4",
-        "Selected_Date": "2026-12-13T19:45:11.842412Z"
+        "Name": "Nikita Krylov",
+        "Profile_URL": "https://www.ufc.com/athlete/nikita-krylov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/KRYLOV_NIKITA_07-26.png?itok=LvoJiTaN",
+        "Record": "30-11-0 (W-L-D)",
+        "SLpM": "4.31",
+        "SApM": "2.58",
+        "TD_Avg": "2.17",
+        "Sub_Avg": "1.37",
+        "Fight_Time": "06:34",
+        "Fight_Time_Seconds": 394,
+        "Division": "Light Heavyweight",
+        "Rank": "15",
+        "Selected_Date": "2026-12-14T22:01:20.722949Z"
     },
     "past_fighters": [
-        "Tofiq Musayev",
         "Kevin Holland",
         "Rei Tsuruya",
         "Bogdan Guskov",
         "Nursulton Ruziboev",
         "Jan B\u0142achowicz",
-        "Michael Venom Page"
+        "Michael Venom Page",
+        "Max Holloway"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1667,7 +1667,7 @@
             "Fight_Time_Seconds": 394,
             "Division": "Light Heavyweight",
             "Rank": "15",
-            "Selected_Date": "2026-11-22T13:07:08.335578Z"
+            "Selected_Date": "2026-12-14T22:01:20.722949Z"
         },
         "Zhang Mingyang": {
             "Name": "Zhang Mingyang",
