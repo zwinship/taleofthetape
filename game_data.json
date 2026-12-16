@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Brandon Moreno",
-        "Profile_URL": "https://www.ufc.com/athlete/brandon-moreno",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-03/MORENO_BRANDON_03-29.png?itok=8NfFtl4u",
-        "Record": "23-8-2 (W-L-D)",
-        "SLpM": "3.96",
+        "Name": "Shara Magomedov",
+        "Profile_URL": "https://www.ufc.com/athlete/shara-magomedov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-06/MAGOMEDOV_SHARA_06-27.png?itok=G0P2Z4ak",
+        "Record": "17-1-0 (W-L-D)",
+        "SLpM": "5.55",
         "SApM": "3.62",
-        "TD_Avg": "1.51",
-        "Sub_Avg": "0.39",
-        "Fight_Time": "17:08",
-        "Fight_Time_Seconds": 1028,
-        "Division": "Flyweight",
-        "Rank": "8",
-        "Selected_Date": "2026-12-16T00:56:55.271664Z"
+        "TD_Avg": "0.00",
+        "Sub_Avg": "0.00",
+        "Fight_Time": "13:54",
+        "Fight_Time_Seconds": 834,
+        "Division": "Middleweight",
+        "Rank": "15",
+        "Selected_Date": "2026-12-16T15:50:42.736106Z"
     },
     "past_fighters": [
-        "Rei Tsuruya",
         "Bogdan Guskov",
         "Nursulton Ruziboev",
         "Jan B\u0142achowicz",
         "Michael Venom Page",
         "Max Holloway",
-        "Nikita Krylov"
+        "Nikita Krylov",
+        "Brandon Moreno"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2719,7 +2719,8 @@
             "Fight_Time": "13:54",
             "Fight_Time_Seconds": 834,
             "Division": "Middleweight",
-            "Rank": "15"
+            "Rank": "15",
+            "Selected_Date": "2026-12-16T15:50:42.736106Z"
         },
         "Pavel Andrusca": {
             "Name": "Pavel Andrusca",
