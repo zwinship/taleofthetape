@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Song Yadong",
-        "Profile_URL": "https://www.ufc.com/athlete/song-yadong",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-02/YADONG_SONG_02-22.png?itok=WCb_V9Vo",
-        "Record": "22-8-1 (W-L-D)",
-        "SLpM": "4.58",
-        "SApM": "4.00",
-        "TD_Avg": "0.61",
-        "Sub_Avg": "0.15",
-        "Fight_Time": "13:05",
-        "Fight_Time_Seconds": 785,
+        "Name": "Kyler Phillips",
+        "Profile_URL": "https://www.ufc.com/athlete/kyler-phillips",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/PHILLIPS_KYLER_07-19.png?itok=ksDPo7Da",
+        "Record": "12-4-0 (W-L-D)",
+        "SLpM": "5.04",
+        "SApM": "3.83",
+        "TD_Avg": "2.31",
+        "Sub_Avg": "0.37",
+        "Fight_Time": "12:20",
+        "Fight_Time_Seconds": 740,
         "Division": "Bantamweight",
-        "Rank": "2",
-        "Selected_Date": "2026-12-17T11:29:16.084162Z"
+        "Rank": "14",
+        "Selected_Date": "2026-12-18T10:57:53.333394Z"
     },
     "past_fighters": [
-        "Nursulton Ruziboev",
         "Jan B\u0142achowicz",
         "Michael Venom Page",
         "Max Holloway",
         "Nikita Krylov",
         "Brandon Moreno",
-        "Shara Magomedov"
+        "Shara Magomedov",
+        "Song Yadong"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -51,7 +51,7 @@
             "Fight_Time": "09:22",
             "Fight_Time_Seconds": 562,
             "Division": "Lightweight",
-            "Rank": "2",
+            "Rank": "1",
             "Selected_Date": "2026-10-20T09:50:14.292479Z"
         },
         "Merab Dvalishvili": {
@@ -171,7 +171,7 @@
             "Fight_Time": "16:23",
             "Fight_Time_Seconds": 983,
             "Division": "Lightweight",
-            "Rank": "4",
+            "Rank": "3",
             "Selected_Date": "2026-12-13T19:45:11.842412Z"
         },
         "Jack Della Maddalena": {
@@ -212,7 +212,7 @@
             "Fight_Time": "12:16",
             "Fight_Time_Seconds": 736,
             "Division": "Lightweight",
-            "Rank": "3",
+            "Rank": "2",
             "Selected_Date": "2026-07-25T07:19:03.818758Z"
         },
         "Charles Oliveira": {
@@ -421,7 +421,7 @@
             "Fight_Time": "12:22",
             "Fight_Time_Seconds": 742,
             "Division": "Flyweight",
-            "Rank": "15",
+            "Rank": "14",
             "Selected_Date": "2026-10-25T09:36:41.166573Z"
         },
         "Charles Johnson": {
@@ -677,7 +677,7 @@
             "Fight_Time_Seconds": 740,
             "Division": "Bantamweight",
             "Rank": "14",
-            "Selected_Date": "2026-07-14T07:10:45.048436Z"
+            "Selected_Date": "2026-12-18T10:57:53.333394Z"
         },
         "Marcus McGhee": {
             "Name": "Marcus McGhee",
@@ -720,7 +720,7 @@
             "Fight_Time": "10:31",
             "Fight_Time_Seconds": 631,
             "Division": "Lightweight",
-            "Rank": "1",
+            "Rank": "4",
             "Selected_Date": "2026-02-25T06:06:10.568316Z"
         },
         "Yair Rodriguez": {
@@ -1813,7 +1813,7 @@
             "Fight_Time": "08:52",
             "Fight_Time_Seconds": 532,
             "Division": "Heavyweight",
-            "Rank": "14",
+            "Rank": "15",
             "Selected_Date": "2026-09-06T09:11:30.407595Z"
         },
         "Ante Delija": {
@@ -1828,7 +1828,7 @@
             "Fight_Time": "03:01",
             "Fight_Time_Seconds": 181,
             "Division": "Heavyweight",
-            "Rank": "11",
+            "Rank": "12",
             "Selected_Date": "2026-09-15T09:49:20.330884Z"
         },
         "Marcin Tybura": {
@@ -2184,7 +2184,7 @@
             "Fight_Time": "15:00",
             "Fight_Time_Seconds": 900,
             "Division": "Heavyweight",
-            "Rank": "13",
+            "Rank": "14",
             "Selected_Date": "2026-09-10T09:25:24.231936Z"
         },
         "Aaron Pico": {
@@ -2705,7 +2705,7 @@
             "SLpM": "Standing \n      0 (0 %)",
             "Fight_Time_Seconds": 0,
             "Division": "Lightweight",
-            "Rank": "9"
+            "Rank": "10"
         },
         "Shara Magomedov": {
             "Name": "Shara Magomedov",
