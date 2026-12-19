@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Kyler Phillips",
-        "Profile_URL": "https://www.ufc.com/athlete/kyler-phillips",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-07/PHILLIPS_KYLER_07-19.png?itok=ksDPo7Da",
-        "Record": "12-4-0 (W-L-D)",
-        "SLpM": "5.04",
-        "SApM": "3.83",
-        "TD_Avg": "2.31",
-        "Sub_Avg": "0.37",
-        "Fight_Time": "12:20",
-        "Fight_Time_Seconds": 740,
-        "Division": "Bantamweight",
-        "Rank": "14",
-        "Selected_Date": "2026-12-18T10:57:53.333394Z"
+        "Name": "Yaroslav Amosov",
+        "Profile_URL": "https://www.ufc.com/athlete/yaroslav-amosov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-12/AMOSOV_YAROSLAV_12-13.png?itok=Ka_w0ilG",
+        "Record": "29-1-0 (W-L-D)",
+        "SLpM": "2.78",
+        "SApM": "1.55",
+        "TD_Avg": "4.64",
+        "Sub_Avg": "4.64",
+        "Fight_Time": "03:14",
+        "Fight_Time_Seconds": 194,
+        "Division": "Welterweight",
+        "Rank": "15",
+        "Selected_Date": "2026-12-19T10:30:03.670637Z"
     },
     "past_fighters": [
-        "Jan B\u0142achowicz",
         "Michael Venom Page",
         "Max Holloway",
         "Nikita Krylov",
         "Brandon Moreno",
         "Shara Magomedov",
-        "Song Yadong"
+        "Song Yadong",
+        "Kyler Phillips"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2245,7 +2245,7 @@
             "Fight_Time_Seconds": 194,
             "Division": "Welterweight",
             "Rank": "15",
-            "Selected_Date": "2026-07-17T07:18:01.913389Z"
+            "Selected_Date": "2026-12-19T10:30:03.670637Z"
         },
         "Raoni Barcelos": {
             "Name": "Raoni Barcelos",
