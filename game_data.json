@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Gabriella Fernandes",
-        "Profile_URL": "https://www.ufc.com/athlete/gabriella-fernandes",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-11/FERNANDES_GABRIELLA_11-07.png?itok=atSbr2TW",
-        "Record": "11-5-0 (W-L-D)",
-        "SLpM": "3.41",
-        "SApM": "4.99",
-        "TD_Avg": "0.34",
-        "Sub_Avg": "0.17",
-        "Fight_Time": "12:26",
-        "Fight_Time_Seconds": 746,
-        "Division": "Poids mouche f\u00e9minins",
-        "Rank": "15",
-        "Selected_Date": "2026-12-25T11:58:36.115070Z"
+        "Name": "Fatima Kline",
+        "Profile_URL": "https://www.ufc.com/athlete/fatima-kline",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-07/KLINE_FATIMA_07-18.png?itok=6Q4gN1iL",
+        "Record": "10-1-0 (W-L-D)",
+        "SLpM": "4.88",
+        "SApM": "2.46",
+        "TD_Avg": "3.13",
+        "Sub_Avg": "0.22",
+        "Fight_Time": "13:25",
+        "Fight_Time_Seconds": 805,
+        "Division": "Poids paille f\u00e9minins",
+        "Rank": "5",
+        "Selected_Date": "2026-12-26T11:29:38.883332Z"
     },
     "past_fighters": [
-        "Kyler Phillips",
         "Yaroslav Amosov",
         "Josh Hokit",
         "Navajo Stirling",
         "Abdul Rakhman Yakhyaev",
         "Raoni Barcelos",
-        "Mauricio Ruffy"
+        "Mauricio Ruffy",
+        "Gabriella Fernandes"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -3109,7 +3109,8 @@
             "Fight_Time": "13:25",
             "Fight_Time_Seconds": 805,
             "Division": "Poids paille f\u00e9minins",
-            "Rank": "5"
+            "Rank": "5",
+            "Selected_Date": "2026-12-26T11:29:38.883332Z"
         },
         "Yan Xiaonan": {
             "Name": "Yan Xiaonan",
