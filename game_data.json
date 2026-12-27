@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Fatima Kline",
-        "Profile_URL": "https://www.ufc.com/athlete/fatima-kline",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-07/KLINE_FATIMA_07-18.png?itok=6Q4gN1iL",
-        "Record": "10-1-0 (W-L-D)",
-        "SLpM": "4.88",
-        "SApM": "2.46",
-        "TD_Avg": "3.13",
-        "Sub_Avg": "0.22",
-        "Fight_Time": "13:25",
-        "Fight_Time_Seconds": 805,
-        "Division": "Poids paille f\u00e9minins",
-        "Rank": "5",
-        "Selected_Date": "2026-12-26T11:29:38.883332Z"
+        "Name": "Rafa Garcia",
+        "Profile_URL": "https://www.ufc.com/athlete/rafa-garcia",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-04/GARCIA_RAFA_04-25.png?itok=f2XkuI68",
+        "Record": "19-4-0 (W-L-D)",
+        "SLpM": "4.28",
+        "SApM": "4.42",
+        "TD_Avg": "3.22",
+        "Sub_Avg": "0.40",
+        "Fight_Time": "13:33",
+        "Fight_Time_Seconds": 813,
+        "Division": "Lightweight",
+        "Rank": "15",
+        "Selected_Date": "2026-12-27T11:38:01.055405Z"
     },
     "past_fighters": [
-        "Yaroslav Amosov",
         "Josh Hokit",
         "Navajo Stirling",
         "Abdul Rakhman Yakhyaev",
         "Raoni Barcelos",
         "Mauricio Ruffy",
-        "Gabriella Fernandes"
+        "Gabriella Fernandes",
+        "Fatima Kline"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -2489,7 +2489,8 @@
             "Fight_Time": "13:33",
             "Fight_Time_Seconds": 813,
             "Division": "Lightweight",
-            "Rank": "15"
+            "Rank": "15",
+            "Selected_Date": "2026-12-27T11:38:01.055405Z"
         },
         "Navajo Stirling": {
             "Name": "Navajo Stirling",
