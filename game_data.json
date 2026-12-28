@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Rafa Garcia",
-        "Profile_URL": "https://www.ufc.com/athlete/rafa-garcia",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-04/GARCIA_RAFA_04-25.png?itok=f2XkuI68",
-        "Record": "19-4-0 (W-L-D)",
-        "SLpM": "4.28",
-        "SApM": "4.42",
-        "TD_Avg": "3.22",
-        "Sub_Avg": "0.40",
-        "Fight_Time": "13:33",
-        "Fight_Time_Seconds": 813,
-        "Division": "Lightweight",
-        "Rank": "15",
-        "Selected_Date": "2026-12-27T11:38:01.055405Z"
+        "Name": "Alexander Volkov",
+        "Profile_URL": "https://www.ufc.com/athlete/alexander-volkov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-10/VOLKOV_ALEXANDER_10-25.png?itok=PFhcuxBv",
+        "Record": "39-11-0 (W-L-D)",
+        "SLpM": "4.78",
+        "SApM": "2.86",
+        "TD_Avg": "0.57",
+        "Sub_Avg": "0.23",
+        "Fight_Time": "13:03",
+        "Fight_Time_Seconds": 783,
+        "Division": "Heavyweight",
+        "Rank": "3",
+        "Selected_Date": "2026-12-28T13:57:31.252819Z"
     },
     "past_fighters": [
-        "Josh Hokit",
         "Navajo Stirling",
         "Abdul Rakhman Yakhyaev",
         "Raoni Barcelos",
         "Mauricio Ruffy",
         "Gabriella Fernandes",
-        "Fatima Kline"
+        "Fatima Kline",
+        "Rafa Garcia"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1724,7 +1724,7 @@
             "Fight_Time_Seconds": 783,
             "Division": "Heavyweight",
             "Rank": "3",
-            "Selected_Date": "2026-03-02T05:59:08.555553Z"
+            "Selected_Date": "2026-12-28T13:57:31.252819Z"
         },
         "Sergei Pavlovich": {
             "Name": "Sergei Pavlovich",
