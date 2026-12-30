@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Michael Morales",
-        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/michael-morales",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/MORALES_MICHAEL_11-15.png?itok=14-c1F89",
-        "Record": "19-0-0 (W-L-D)",
-        "SLpM": "5.68",
-        "SApM": "3.26",
-        "TD_Avg": "1.04",
-        "Sub_Avg": "0.00",
-        "Fight_Time": "09:00",
-        "Fight_Time_Seconds": 540,
+        "Name": "Leon Edwards",
+        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/leon-edwards",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/EDWARDS_LEON_11-15.png?itok=vnOuYzwH",
+        "Record": "22-6-0 (W-L-D)",
+        "SLpM": "2.60",
+        "SApM": "2.44",
+        "TD_Avg": "1.25",
+        "Sub_Avg": "0.36",
+        "Fight_Time": "16:47",
+        "Fight_Time_Seconds": 1007,
         "Division": "Welterweight",
-        "Rank": "3",
-        "Selected_Date": "2026-12-29T13:20:51.916427Z"
+        "Rank": "11",
+        "Selected_Date": "2026-12-30T12:36:06.834569Z"
     },
     "past_fighters": [
-        "Abdul Rakhman Yakhyaev",
         "Raoni Barcelos",
         "Mauricio Ruffy",
         "Gabriella Fernandes",
         "Fatima Kline",
         "Rafa Garcia",
-        "Alexander Volkov"
+        "Alexander Volkov",
+        "Michael Morales"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1198,7 +1198,7 @@
             "Fight_Time_Seconds": 1007,
             "Division": "Welterweight",
             "Rank": "11",
-            "Selected_Date": "2026-05-07T07:43:03.923231Z"
+            "Selected_Date": "2026-12-30T12:36:06.834569Z"
         },
         "Joaquin Buckley": {
             "Name": "Joaquin Buckley",
