@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Leon Edwards",
-        "Profile_URL": "https://www.ufc.com/index%2Ephp/athlete/leon-edwards",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/EDWARDS_LEON_11-15.png?itok=vnOuYzwH",
-        "Record": "22-6-0 (W-L-D)",
-        "SLpM": "2.60",
-        "SApM": "2.44",
-        "TD_Avg": "1.25",
-        "Sub_Avg": "0.36",
-        "Fight_Time": "16:47",
-        "Fight_Time_Seconds": 1007,
+        "Name": "Shavkat Rakhmonov",
+        "Profile_URL": "https://www.ufc.com/athlete/shavkat-rakhmonov",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-01/5/RAKHMONOV_SHAVKAT_12-07.png?itok=m26zEPBe",
+        "Record": "19-0-0 (W-L-D)",
+        "SLpM": "3.25",
+        "SApM": "2.17",
+        "TD_Avg": "1.40",
+        "Sub_Avg": "1.20",
+        "Fight_Time": "10:44",
+        "Fight_Time_Seconds": 644,
         "Division": "Welterweight",
-        "Rank": "11",
-        "Selected_Date": "2026-12-30T12:36:06.834569Z"
+        "Rank": "2",
+        "Selected_Date": "2026-12-31T12:54:10.979384Z"
     },
     "past_fighters": [
-        "Raoni Barcelos",
         "Mauricio Ruffy",
         "Gabriella Fernandes",
         "Fatima Kline",
         "Rafa Garcia",
         "Alexander Volkov",
-        "Michael Morales"
+        "Michael Morales",
+        "Leon Edwards"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1124,7 +1124,7 @@
             "Fight_Time_Seconds": 644,
             "Division": "Welterweight",
             "Rank": "2",
-            "Selected_Date": "2026-11-15T12:32:00.415651Z"
+            "Selected_Date": "2026-12-31T12:54:10.979384Z"
         },
         "Michael Morales": {
             "Name": "Michael Morales",
