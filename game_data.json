@@ -1,27 +1,27 @@
 {
     "daily_fighter": {
-        "Name": "Tatiana Suarez",
-        "Profile_URL": "https://www.ufc.com/athlete/tatiana-suarez",
-        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2026-11/SUAREZ_TATIANA_11-07.png?itok=t7n-RRWm",
-        "Record": "14-1-0 (W-L-D)",
-        "SLpM": "2.75",
-        "SApM": "1.57",
-        "TD_Avg": "3.99",
-        "Sub_Avg": "0.59",
-        "Fight_Time": "11:37",
-        "Fight_Time_Seconds": 697,
-        "Division": "Poids paille f\u00e9minins",
-        "Rank": "1",
-        "Selected_Date": "2027-01-01T13:27:01.363781Z"
+        "Name": "Sean Brady",
+        "Profile_URL": "https://www.ufc.com/athlete/sean-brady",
+        "Picture_URL": "https://ufc.com/images/styles/event_results_athlete_headshot/s3/2025-11/BRADY_SEAN_11-15.png?itok=AC4QCIbp",
+        "Record": "18-2-0 (W-L-D)",
+        "SLpM": "3.96",
+        "SApM": "3.05",
+        "TD_Avg": "3.53",
+        "Sub_Avg": "0.91",
+        "Fight_Time": "13:11",
+        "Fight_Time_Seconds": 791,
+        "Division": "Welterweight",
+        "Rank": "5",
+        "Selected_Date": "2027-01-02T11:58:39.697494Z"
     },
     "past_fighters": [
-        "Gabriella Fernandes",
         "Fatima Kline",
         "Rafa Garcia",
         "Alexander Volkov",
         "Michael Morales",
         "Leon Edwards",
-        "Shavkat Rakhmonov"
+        "Shavkat Rakhmonov",
+        "Tatiana Suarez"
     ],
     "fighter_data": {
         "Islam Makhachev": {
@@ -1168,7 +1168,8 @@
             "Fight_Time": "13:11",
             "Fight_Time_Seconds": 791,
             "Division": "Welterweight",
-            "Rank": "5"
+            "Rank": "5",
+            "Selected_Date": "2027-01-02T11:58:39.697494Z"
         },
         "Kamaru Usman": {
             "Name": "Kamaru Usman",
